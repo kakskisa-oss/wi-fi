@@ -1,0 +1,172 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Kaks-net</title>
+<meta name="claude:search" content="Сайт интернет-провайдера Kaks-net на русском языке: гигабитный безлимитный тариф за 2300 грн в месяц, этапы подключения и телефон оператора. Страница-визитка для абонентов и новых клиентов домашнего интернета и Wi-Fi.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700&family=Unbounded:wght@500;700&display=swap">
+<style>
+/* Layout: широкая шапка с огромным номером скорости, ниже тариф, шаги подключения и контакты */
+:root{
+  --bg:#f4f7f6; --surface:#ffffff; --fg:#10201c; --muted:#54675f; --line:#d5e0db;
+  --accent:#0b8f6a; --accent-fg:#ffffff; --signal:#e2542b;
+  --font-display:"Unbounded","Arial Black",system-ui,sans-serif;
+  --font-body:"Manrope",system-ui,sans-serif;
+  --font-mono:ui-monospace,"SF Mono",Menlo,monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0b1613; --surface:#12231e; --fg:#e8f3ef; --muted:#93aaa1; --line:#223a32;
+  --accent:#3fd9a8; --accent-fg:#052a1f; --signal:#ff7a4d; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0b1613; --surface:#12231e; --fg:#e8f3ef; --muted:#93aaa1; --line:#223a32;
+  --accent:#3fd9a8; --accent-fg:#052a1f; --signal:#ff7a4d; color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--font-body);font-size:16px;line-height:1.6}
+.wrap{max-width:1000px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1,h2,h3{font-family:var(--font-display);line-height:1.15;margin:0;text-wrap:balance;font-weight:700}
+p{margin:0}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+
+nav{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-block:20px;flex-wrap:wrap}
+.logo{font-family:var(--font-display);font-weight:700;font-size:1.25rem;text-decoration:none;display:flex;align-items:center;gap:10px}
+.bars{display:inline-flex;align-items:flex-end;gap:3px;height:22px}
+.bars i{display:block;width:5px;background:var(--accent);border-radius:1px}
+.bars i:nth-child(1){height:30%}.bars i:nth-child(2){height:55%}.bars i:nth-child(3){height:78%}.bars i:nth-child(4){height:100%;background:var(--signal)}
+.navphone{font-family:var(--font-mono);text-decoration:none;font-weight:700;border:1px solid var(--line);padding:8px 14px;border-radius:6px;background:var(--surface)}
+
+.hero{padding-block:40px 56px}
+.hero .kicker{font-family:var(--font-mono);color:var(--muted);font-size:.85rem;letter-spacing:.08em;text-transform:uppercase}
+.speed{font-family:var(--font-display);font-weight:700;font-size:clamp(4.5rem,22vw,11rem);line-height:.95;margin:12px 0 4px;color:var(--accent);letter-spacing:-.03em}
+.speed small{font-size:.22em;letter-spacing:0;color:var(--fg);margin-left:.15em}
+.hero h1{font-size:clamp(1.4rem,4.5vw,2.2rem);max-width:22ch}
+.hero p.lead{color:var(--muted);max-width:52ch;margin-top:16px;font-size:1.1rem}
+.cta{display:inline-block;margin-top:28px;background:var(--accent);color:var(--accent-fg);font-weight:700;text-decoration:none;padding:14px 24px;border-radius:8px}
+
+section{padding-block:48px;border-top:1px solid var(--line)}
+section>.wrap>h2{font-size:clamp(1.3rem,3.5vw,1.8rem);margin-bottom:28px}
+
+.tariffs{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.tariff{background:var(--surface);border:2px solid var(--accent);border-radius:12px;padding:28px;min-width:0}
+.tariff h3{font-size:1.15rem}
+.price{font-family:var(--font-display);font-size:2.6rem;font-weight:700;margin:16px 0 4px;font-variant-numeric:tabular-nums}
+.price span{font-size:1rem;font-weight:500;color:var(--muted)}
+.tariff ul{list-style:none;padding:0;margin:20px 0 0;display:grid;gap:10px}
+.tariff li{padding-left:26px;position:relative}
+.tariff li::before{content:"";position:absolute;left:0;top:.45em;width:12px;height:7px;border-left:3px solid var(--accent);border-bottom:3px solid var(--accent);transform:rotate(-45deg)}
+.other{border:2px dashed var(--line);border-radius:12px;padding:28px;display:flex;flex-direction:column;justify-content:center;gap:10px;color:var(--muted);min-width:0}
+.other h3{color:var(--fg);font-size:1.15rem}
+.calc{margin-top:20px;color:var(--muted);font-size:.95rem}
+.calc b{color:var(--fg);font-variant-numeric:tabular-nums}
+
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;list-style:none;padding:0;margin:0;counter-reset:s}
+.steps li{counter-increment:s;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:20px;min-width:0}
+.steps li::before{content:counter(s);font-family:var(--font-display);font-weight:700;color:var(--signal);font-size:1.6rem;display:block;margin-bottom:8px}
+.steps b{display:block;margin-bottom:4px}
+.steps span{color:var(--muted)}
+
+.contact{display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:28px}
+.bigphone{font-family:var(--font-mono);font-weight:700;font-size:clamp(1.5rem,6vw,2.4rem);text-decoration:none;display:block;overflow-wrap:anywhere}
+.row{display:flex;gap:10px;flex-wrap:wrap}
+button,.btn{font:inherit;font-weight:700;border-radius:8px;padding:12px 20px;cursor:pointer;text-decoration:none;display:inline-block}
+button{background:transparent;color:var(--fg);border:2px solid var(--line)}
+.btn{background:var(--accent);color:var(--accent-fg);border:2px solid var(--accent)}
+.hint{color:var(--muted);font-size:.9rem;margin-top:8px;min-height:1.4em}
+footer{padding-block:32px;color:var(--muted);font-size:.9rem;border-top:1px solid var(--line)}
+</style>
+
+<header class="wrap">
+  <nav>
+    <a class="logo" href="#top" id="top"><span class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span>Kaks-net</a>
+    <a class="navphone" href="tel:+380975901390">+380 97 590 13 90</a>
+  </nav>
+</header>
+
+<main>
+  <div class="hero">
+    <div class="wrap">
+      <p class="kicker">Домашний интернет и Wi-Fi</p>
+      <div class="speed" aria-label="1 гигабит в секунду">1000<small>Мбит/с</small></div>
+      <h1>Безлимитный гигабитный интернет без ограничений по трафику</h1>
+      <p class="lead">Kaks-net подключает дома и офисы к быстрому и стабильному Wi-Fi. Выбирайте тариф и звоните оператору, он ответит на вопросы и согласует подключение.</p>
+      <a class="cta" href="#contacts">Позвонить оператору</a>
+    </div>
+  </div>
+
+  <section id="tariffs">
+    <div class="wrap">
+      <h2>Тарифы</h2>
+      <div class="tariffs" id="tariffList"></div>
+      <p class="calc" id="calc"></p>
+    </div>
+  </section>
+
+  <section id="how">
+    <div class="wrap">
+      <h2>Как подключиться</h2>
+      <ol class="steps">
+        <li><b>Позвоните нам</b><span>Назовите адрес, оператор проверит возможность подключения.</span></li>
+        <li><b>Выберите тариф</b><span>Подберём подходящий вариант под ваши задачи.</span></li>
+        <li><b>Согласуйте время</b><span>Договоримся о визите мастера в удобный день.</span></li>
+        <li><b>Пользуйтесь</b><span>Wi-Fi работает сразу после настройки оборудования.</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="contacts">
+    <div class="wrap">
+      <h2>Контакты</h2>
+      <div class="contact">
+        <div>
+          <p class="hint" style="margin:0 0 6px">Телефон оператора</p>
+          <a class="bigphone" href="tel:+380975901390" id="phoneText">+380 97 590 13 90</a>
+          <p class="hint" id="copyMsg" aria-live="polite"></p>
+        </div>
+        <div class="row">
+          <a class="btn" href="tel:+380975901390">Позвонить</a>
+          <button type="button" id="copy">Скопировать номер</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">© <span id="year"></span> Kaks-net. Тарифы указаны в гривнах за месяц.</div>
+</footer>
+
+<script>
+(function(){
+  // Тарифы: чтобы добавить новый, допишите объект в список
+  var TARIFFS=[
+    {name:"Безлимит Гигабит",speed:1000,price:2300,features:["Скорость до 1 Гбит/с","Без ограничения трафика","Wi-Fi для всех устройств в доме"]}
+  ];
+  var list=document.getElementById("tariffList");
+  TARIFFS.forEach(function(t){
+    var d=document.createElement("article");d.className="tariff";
+    var h=document.createElement("h3");h.textContent=t.name;
+    var p=document.createElement("div");p.className="price";
+    p.textContent=t.price.toLocaleString("ru-RU")+" грн ";
+    var s=document.createElement("span");s.textContent="/ месяц";p.appendChild(s);
+    var ul=document.createElement("ul");
+    t.features.forEach(function(f){var li=document.createElement("li");li.textContent=f;ul.appendChild(li)});
+    d.append(h,p,ul);list.appendChild(d);
+  });
+  var o=document.createElement("div");o.className="other";
+  o.innerHTML="<h3>Нужен другой вариант?</h3><p>Для офисов и особых условий звоните оператору: подберём решение под вашу задачу.</p>";
+  list.appendChild(o);
+
+  var t0=TARIFFS[0];
+  document.getElementById("calc").innerHTML="Тариф «"+t0.name+"»: <b>"+(t0.price*12).toLocaleString("ru-RU")+" грн</b> за 12 месяцев.";
+  document.getElementById("year").textContent=new Date().getFullYear();
+
+  var msg=document.getElementById("copyMsg");
+  document.getElementById("copy").onclick=function(){
+    var n="+380975901390";
+    function ok(){msg.textContent="Номер скопирован"}
+    function fail(){var r=document.createRange();r.selectNodeContents(document.getElementById("phoneText"));var s=getSelection();s.removeAllRanges();s.addRange(r);msg.textContent="Номер выделен, скопируйте его вручную"}
+    try{navigator.clipboard.writeText(n).then(ok,fail)}catch(e){fail()}
+  };
+})();
+</script>
+
+</body></html>
